@@ -311,6 +311,16 @@ Os experimentos utilizam prefixos dos datasets completos para aumentar gradualme
 
 ## 11. Ambiente experimental
 
+### Hardware
+
+| Componente | Especificação |
+|---|---|
+| Processador | AMD Ryzen 7 5700X |
+| Núcleos físicos | 8 |
+| Processadores lógicos | 16 |
+| Memória RAM | 32 GB |
+| Sistema operacional | Windows 11 Pro, 64 bits |
+
 ### Software
 
 | Software | Versão |
