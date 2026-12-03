@@ -751,17 +751,17 @@ Os resultados obtidos são específicos das implementações e das condições e
 
 20. Declaração de uso de inteligência artificial
 
-Ferramentas de inteligência artificial foram utilizadas durante o desenvolvimento, a preparação dos experimentos e a elaboração da documentação.
+Ferramentas de inteligência artificial foram utilizadas para validação dos experimentos e na revisão da documentação.
 
 A utilização é declarada de maneira explícita para garantir a transparência sobre as contribuições das ferramentas.
 
 | Arquivo ou componente | Ferramenta | Finalidade |
 |---|---|---|
-| `src/main/java/assoc/Main.java` | Auxílio na implementação dos comandos de geração, mineração e benchmark. |
+| `src/main/java/assoc/Main.java` | Auxílio na implementação dos comandos de benchmark. |
 | `scripts/run_bench.ps1` | Geração, parametrização e revisão do script de automação dos experimentos. |
 | `scripts/plot.py` | Auxílio no tratamento dos resultados e na geração dos gráficos. |
-| `README.md` | Elaboração e organização da documentação técnica e experimental. |
-| Procedimentos de validação e experimentação | Orientação dos testes, organização dos procedimentos e interpretação dos resultados. |
+| `README.md` | Revisão e organização da documentação técnica e experimental. |
+| Procedimentos de validação e experimentação | Orientação dos testes, organização dos procedimentos e auxílio na interpretação dos resultados. |
 
 ## 21. Repositório
 
